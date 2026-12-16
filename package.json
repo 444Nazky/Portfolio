@@ -3,10 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "dev": "NODE_OPTIONS='--max-old-space-size=3072' next dev",
+    "build": "NODE_OPTIONS='--max-old-space-size=4096' next build",
+    "start": "NODE_OPTIONS='--max-old-space-size=2048' next start",
+    "lint": "eslint",
+    "dev:turbo": "NODE_OPTIONS='--max-old-space-size=4096 --turbo' next dev"
   },
   "dependencies": {
     "next": "16.3.5",
